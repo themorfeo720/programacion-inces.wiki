@@ -1,4 +1,4 @@
 Welcome to the programacion-inces wiki!
 ***
 
-Chueltas
+Chueltas de codigo
